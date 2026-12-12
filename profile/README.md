@@ -1,5 +1,10 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/notchx-protocol/.github/main/profile/assets/logo-white.png">
+  <img src="https://raw.githubusercontent.com/notchx-protocol/.github/main/profile/assets/logo-black.png" alt="NotchX" width="72" height="72">
+</picture>
+
 # NotchX
 
 **Risk grades for Solana's long tail.**
